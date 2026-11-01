@@ -5,8 +5,7 @@
   "fetched": 51,
   "records": [
     {
-      "created": "2005-04-20T00:00:00+00:00",
-      "id": "680951",
+      "updated": "2023-03-07T06:34:33.902910+00:00",
       "links": {
         "bibtex": "https://inspirehep.net/api/literature/680951?format=bibtex",
         "latex-eu": "https://inspirehep.net/api/literature/680951?format=latex-eu",
@@ -16,7 +15,6 @@
         "cv": "https://inspirehep.net/api/literature/680951?format=cv",
         "citations": "https://inspirehep.net/api/literature/?q=refersto%3Arecid%3A680951"
       },
-      "updated": "2023-03-07T06:34:33.902910+00:00",
       "metadata": {
         "first_author": {
           "affiliations_identifiers": [
@@ -59,11 +57,12 @@
           }
         ],
         "earliest_date": "2005-03"
-      }
+      },
+      "created": "2005-04-20T00:00:00+00:00",
+      "id": "680951"
     },
     {
-      "created": "2008-10-28T00:00:00+00:00",
-      "id": "800763",
+      "updated": "2026-02-23T15:24:13.339209+00:00",
       "links": {
         "bibtex": "https://inspirehep.net/api/literature/800763?format=bibtex",
         "latex-eu": "https://inspirehep.net/api/literature/800763?format=latex-eu",
@@ -73,7 +72,6 @@
         "cv": "https://inspirehep.net/api/literature/800763?format=cv",
         "citations": "https://inspirehep.net/api/literature/?q=refersto%3Arecid%3A800763"
       },
-      "updated": "2026-02-23T15:24:13.339209+00:00",
       "metadata": {
         "publication_info": [
           {
@@ -88,12 +86,6 @@
           }
         ],
         "first_author": {
-          "affiliations_identifiers": [
-            {
-              "schema": "ROR",
-              "value": "https://ror.org/05gvnxz63"
-            }
-          ],
           "full_name": "Chekanov, S.",
           "ids": [
             {
@@ -137,12 +129,11 @@
           }
         ],
         "earliest_date": "2008-09"
-      }
+      },
+      "created": "2008-10-28T00:00:00+00:00",
+      "id": "800763"
     },
     {
-      "id": "874738",
-      "updated": "2026-08-01T14:06:10.988482+00:00",
-      "created": "2010-10-28T00:00:00+00:00",
       "links": {
         "bibtex": "https://inspirehep.net/api/literature/874738?format=bibtex",
         "latex-eu": "https://inspirehep.net/api/literature/874738?format=latex-eu",
@@ -163,8 +154,13 @@
           }
         ],
         "first_author": {
+          "affiliations_identifiers": [
+            {
+              "schema": "ROR",
+              "value": "https://ror.org/00ad27c73"
+            }
+          ],
           "full_name": "Khachatryan, Vardan",
-          "last_name": "Khachatryan",
           "ids": [
             {
               "schema": "INSPIRE ID",
@@ -179,6 +175,7 @@
               "value": "V.Khachatryan.1"
             }
           ],
+          "last_name": "Khachatryan",
           "first_name": "Vardan",
           "recid": 1064492
         },
@@ -206,12 +203,12 @@
           }
         ],
         "earliest_date": "2010-10"
-      }
+      },
+      "id": "874738",
+      "updated": "2026-08-01T14:06:10.988482+00:00",
+      "created": "2010-10-28T00:00:00+00:00"
     },
     {
-      "id": "901829",
-      "updated": "2026-08-01T14:05:59.033954+00:00",
-      "created": "2011-05-30T00:00:00+00:00",
       "links": {
         "bibtex": "https://inspirehep.net/api/literature/901829?format=bibtex",
         "latex-eu": "https://inspirehep.net/api/literature/901829?format=latex-eu",
@@ -235,8 +232,13 @@
           }
         ],
         "first_author": {
+          "affiliations_identifiers": [
+            {
+              "schema": "ROR",
+              "value": "https://ror.org/00ad27c73"
+            }
+          ],
           "full_name": "Chatrchyan, Serguei",
-          "last_name": "Chatrchyan",
           "ids": [
             {
               "schema": "INSPIRE ID",
@@ -251,6 +253,7 @@
               "value": "S.Chatrchyan.1"
             }
           ],
+          "last_name": "Chatrchyan",
           "first_name": "Serguei",
           "recid": 1063896
         },
@@ -278,12 +281,12 @@
           }
         ],
         "earliest_date": "2011-05"
-      }
+      },
+      "id": "901829",
+      "updated": "2026-08-01T14:05:59.033954+00:00",
+      "created": "2011-05-30T00:00:00+00:00"
     },
     {
-      "id": "913321",
-      "updated": "2026-08-01T14:06:11.435881+00:00",
-      "created": "2011-06-12T00:00:00+00:00",
       "links": {
         "bibtex": "https://inspirehep.net/api/literature/913321?format=bibtex",
         "latex-eu": "https://inspirehep.net/api/literature/913321?format=latex-eu",
@@ -314,14 +317,7 @@
           }
         ],
         "first_author": {
-          "affiliations_identifiers": [
-            {
-              "schema": "ROR",
-              "value": "https://ror.org/00ad27c73"
-            }
-          ],
           "full_name": "Chatrchyan, Serguei",
-          "last_name": "Chatrchyan",
           "ids": [
             {
               "schema": "INSPIRE ID",
@@ -336,6 +332,7 @@
               "value": "S.Chatrchyan.1"
             }
           ],
+          "last_name": "Chatrchyan",
           "first_name": "Serguei",
           "recid": 1063896
         },
@@ -375,12 +372,12 @@
           }
         ],
         "earliest_date": "2011-06"
-      }
+      },
+      "id": "913321",
+      "updated": "2026-08-01T14:06:11.435881+00:00",
+      "created": "2011-06-12T00:00:00+00:00"
     },
     {
-      "id": "896527",
-      "updated": "2026-08-01T14:05:50.124541+00:00",
-      "created": "2011-04-18T00:00:00+00:00",
       "links": {
         "bibtex": "https://inspirehep.net/api/literature/896527?format=bibtex",
         "latex-eu": "https://inspirehep.net/api/literature/896527?format=latex-eu",
@@ -405,6 +402,7 @@
         ],
         "first_author": {
           "full_name": "Chatrchyan, Serguei",
+          "last_name": "Chatrchyan",
           "ids": [
             {
               "schema": "INSPIRE ID",
@@ -419,7 +417,6 @@
               "value": "S.Chatrchyan.1"
             }
           ],
-          "last_name": "Chatrchyan",
           "first_name": "Serguei",
           "recid": 1063896
         },
@@ -447,12 +444,12 @@
           }
         ],
         "earliest_date": "2011-04"
-      }
+      },
+      "id": "896527",
+      "updated": "2026-08-01T14:05:50.124541+00:00",
+      "created": "2011-04-18T00:00:00+00:00"
     },
     {
-      "id": "891814",
-      "updated": "2026-08-17T16:32:15.461096+00:00",
-      "created": "2011-03-07T00:00:00+00:00",
       "links": {
         "bibtex": "https://inspirehep.net/api/literature/891814?format=bibtex",
         "latex-eu": "https://inspirehep.net/api/literature/891814?format=latex-eu",
@@ -476,6 +473,12 @@
           }
         ],
         "first_author": {
+          "affiliations_identifiers": [
+            {
+              "schema": "ROR",
+              "value": "https://ror.org/00ad27c73"
+            }
+          ],
           "full_name": "Chatrchyan, Serguei",
           "ids": [
             {
@@ -519,12 +522,12 @@
           }
         ],
         "earliest_date": "2011-03"
-      }
+      },
+      "id": "891814",
+      "updated": "2026-08-17T16:32:15.461096+00:00",
+      "created": "2011-03-07T00:00:00+00:00"
     },
     {
-      "id": "1094855",
-      "updated": "2026-08-01T14:15:15.635246+00:00",
-      "created": "2012-03-26T00:00:00+00:00",
       "links": {
         "bibtex": "https://inspirehep.net/api/literature/1094855?format=bibtex",
         "latex-eu": "https://inspirehep.net/api/literature/1094855?format=latex-eu",
@@ -552,6 +555,7 @@
             }
           ],
           "full_name": "Chatrchyan, Serguei",
+          "last_name": "Chatrchyan",
           "ids": [
             {
               "schema": "INSPIRE ID",
@@ -566,7 +570,6 @@
               "value": "S.Chatrchyan.1"
             }
           ],
-          "last_name": "Chatrchyan",
           "first_name": "Serguei",
           "recid": 1063896
         },
@@ -594,12 +597,12 @@
           }
         ],
         "earliest_date": "2012-03"
-      }
+      },
+      "id": "1094855",
+      "updated": "2026-08-01T14:15:15.635246+00:00",
+      "created": "2012-03-26T00:00:00+00:00"
     },
     {
-      "id": "1116526",
-      "updated": "2026-08-01T14:14:15.184793+00:00",
-      "created": "2012-05-30T00:00:00+00:00",
       "links": {
         "bibtex": "https://inspirehep.net/api/literature/1116526?format=bibtex",
         "latex-eu": "https://inspirehep.net/api/literature/1116526?format=latex-eu",
@@ -622,6 +625,12 @@
           }
         ],
         "first_author": {
+          "affiliations_identifiers": [
+            {
+              "schema": "ROR",
+              "value": "https://ror.org/00ad27c73"
+            }
+          ],
           "full_name": "Chatrchyan, Serguei",
           "ids": [
             {
@@ -665,12 +674,12 @@
           }
         ],
         "earliest_date": "2012-05"
-      }
+      },
+      "id": "1116526",
+      "updated": "2026-08-01T14:14:15.184793+00:00",
+      "created": "2012-05-30T00:00:00+00:00"
     },
     {
-      "id": "1115185",
-      "updated": "2026-08-01T14:13:47.170083+00:00",
-      "created": "2012-05-17T00:00:00+00:00",
       "links": {
         "bibtex": "https://inspirehep.net/api/literature/1115185?format=bibtex",
         "latex-eu": "https://inspirehep.net/api/literature/1115185?format=latex-eu",
@@ -694,6 +703,12 @@
           }
         ],
         "first_author": {
+          "affiliations_identifiers": [
+            {
+              "schema": "ROR",
+              "value": "https://ror.org/00ad27c73"
+            }
+          ],
           "full_name": "Chatrchyan, Serguei",
           "ids": [
             {
@@ -737,12 +752,12 @@
           }
         ],
         "earliest_date": "2012-05"
-      }
+      },
+      "id": "1115185",
+      "updated": "2026-08-01T14:13:47.170083+00:00",
+      "created": "2012-05-17T00:00:00+00:00"
     },
     {
-      "id": "1188683",
-      "updated": "2026-08-01T14:14:20.756888+00:00",
-      "created": "2012-09-30T00:00:00+00:00",
       "links": {
         "bibtex": "https://inspirehep.net/api/literature/1188683?format=bibtex",
         "latex-eu": "https://inspirehep.net/api/literature/1188683?format=latex-eu",
@@ -767,7 +782,6 @@
         ],
         "first_author": {
           "full_name": "Chatrchyan, Serguei",
-          "last_name": "Chatrchyan",
           "ids": [
             {
               "schema": "INSPIRE ID",
@@ -782,6 +796,7 @@
               "value": "S.Chatrchyan.1"
             }
           ],
+          "last_name": "Chatrchyan",
           "first_name": "Serguei",
           "recid": 1063896
         },
@@ -809,12 +824,12 @@
           }
         ],
         "earliest_date": "2012-09"
-      }
+      },
+      "id": "1188683",
+      "updated": "2026-08-01T14:14:20.756888+00:00",
+      "created": "2012-09-30T00:00:00+00:00"
     },
     {
-      "id": "1111141",
-      "updated": "2026-08-01T14:14:08.918875+00:00",
-      "created": "2012-04-17T00:00:00+00:00",
       "links": {
         "bibtex": "https://inspirehep.net/api/literature/1111141?format=bibtex",
         "latex-eu": "https://inspirehep.net/api/literature/1111141?format=latex-eu",
@@ -884,12 +899,12 @@
           }
         ],
         "earliest_date": "2012-04"
-      }
+      },
+      "id": "1111141",
+      "updated": "2026-08-01T14:14:08.918875+00:00",
+      "created": "2012-04-17T00:00:00+00:00"
     },
     {
-      "id": "1124338",
-      "updated": "2026-08-01T14:14:32.448010+00:00",
-      "created": "2012-07-31T00:00:00+00:00",
       "links": {
         "bibtex": "https://inspirehep.net/api/literature/1124338?format=bibtex",
         "latex-eu": "https://inspirehep.net/api/literature/1124338?format=latex-eu",
@@ -910,14 +925,7 @@
           }
         ],
         "first_author": {
-          "affiliations_identifiers": [
-            {
-              "schema": "ROR",
-              "value": "https://ror.org/00ad27c73"
-            }
-          ],
           "full_name": "Chatrchyan, Serguei",
-          "last_name": "Chatrchyan",
           "ids": [
             {
               "schema": "INSPIRE ID",
@@ -932,6 +940,7 @@
               "value": "S.Chatrchyan.1"
             }
           ],
+          "last_name": "Chatrchyan",
           "first_name": "Serguei",
           "recid": 1063896
         },
@@ -959,12 +968,12 @@
           }
         ],
         "earliest_date": "2012-07"
-      }
+      },
+      "id": "1124338",
+      "updated": "2026-08-01T14:14:32.448010+00:00",
+      "created": "2012-07-31T00:00:00+00:00"
     },
     {
-      "id": "1089334",
-      "updated": "2026-08-01T14:14:17.589377+00:00",
-      "created": "2012-02-16T00:00:00+00:00",
       "links": {
         "bibtex": "https://inspirehep.net/api/literature/1089334?format=bibtex",
         "latex-eu": "https://inspirehep.net/api/literature/1089334?format=latex-eu",
@@ -1031,12 +1040,12 @@
           }
         ],
         "earliest_date": "2012-02"
-      }
+      },
+      "id": "1089334",
+      "updated": "2026-08-01T14:14:17.589377+00:00",
+      "created": "2012-02-16T00:00:00+00:00"
     },
     {
-      "id": "1088232",
-      "updated": "2026-08-01T14:14:19.259911+00:00",
-      "created": "2012-02-07T00:00:00+00:00",
       "links": {
         "bibtex": "https://inspirehep.net/api/literature/1088232?format=bibtex",
         "latex-eu": "https://inspirehep.net/api/literature/1088232?format=latex-eu",
@@ -1064,6 +1073,7 @@
             }
           ],
           "full_name": "Chatrchyan, Serguei",
+          "last_name": "Chatrchyan",
           "ids": [
             {
               "schema": "INSPIRE ID",
@@ -1078,7 +1088,6 @@
               "value": "S.Chatrchyan.1"
             }
           ],
-          "last_name": "Chatrchyan",
           "first_name": "Serguei",
           "recid": 1063896
         },
@@ -1106,20 +1115,14 @@
           }
         ],
         "earliest_date": "2012-02"
-      }
+      },
+      "id": "1088232",
+      "updated": "2026-08-01T14:14:19.259911+00:00",
+      "created": "2012-02-07T00:00:00+00:00"
     },
     {
-      "links": {
-        "bibtex": "https://inspirehep.net/api/literature/1208703?format=bibtex",
-        "latex-eu": "https://inspirehep.net/api/literature/1208703?format=latex-eu",
-        "latex-us": "https://inspirehep.net/api/literature/1208703?format=latex-us",
-        "json": "https://inspirehep.net/api/literature/1208703?format=json",
-        "json-expanded": "https://inspirehep.net/api/literature/1208703?format=json-expanded",
-        "cv": "https://inspirehep.net/api/literature/1208703?format=cv",
-        "citations": "https://inspirehep.net/api/literature/?q=refersto%3Arecid%3A1208703"
-      },
-      "updated": "2026-08-01T14:14:55.836406+00:00",
       "created": "2012-12-26T00:00:00+00:00",
+      "updated": "2026-08-01T14:14:55.836406+00:00",
       "metadata": {
         "publication_info": [
           {
@@ -1152,7 +1155,6 @@
             }
           ],
           "full_name": "Chatrchyan, Serguei",
-          "last_name": "Chatrchyan",
           "ids": [
             {
               "schema": "INSPIRE ID",
@@ -1167,6 +1169,7 @@
               "value": "S.Chatrchyan.1"
             }
           ],
+          "last_name": "Chatrchyan",
           "first_name": "Serguei",
           "recid": 1063896
         },
@@ -1198,12 +1201,18 @@
         ],
         "earliest_date": "2012-12"
       },
-      "id": "1208703"
+      "id": "1208703",
+      "links": {
+        "bibtex": "https://inspirehep.net/api/literature/1208703?format=bibtex",
+        "latex-eu": "https://inspirehep.net/api/literature/1208703?format=latex-eu",
+        "latex-us": "https://inspirehep.net/api/literature/1208703?format=latex-us",
+        "json": "https://inspirehep.net/api/literature/1208703?format=json",
+        "json-expanded": "https://inspirehep.net/api/literature/1208703?format=json-expanded",
+        "cv": "https://inspirehep.net/api/literature/1208703?format=cv",
+        "citations": "https://inspirehep.net/api/literature/?q=refersto%3Arecid%3A1208703"
+      }
     },
     {
-      "id": "1118578",
-      "updated": "2026-08-01T14:13:49.997362+00:00",
-      "created": "2012-06-18T00:00:00+00:00",
       "links": {
         "bibtex": "https://inspirehep.net/api/literature/1118578?format=bibtex",
         "latex-eu": "https://inspirehep.net/api/literature/1118578?format=latex-eu",
@@ -1267,20 +1276,14 @@
           }
         ],
         "earliest_date": "2012-06"
-      }
+      },
+      "id": "1118578",
+      "updated": "2026-08-01T14:13:49.997362+00:00",
+      "created": "2012-06-18T00:00:00+00:00"
     },
     {
-      "links": {
-        "bibtex": "https://inspirehep.net/api/literature/1237104?format=bibtex",
-        "latex-eu": "https://inspirehep.net/api/literature/1237104?format=latex-eu",
-        "latex-us": "https://inspirehep.net/api/literature/1237104?format=latex-us",
-        "json": "https://inspirehep.net/api/literature/1237104?format=json",
-        "json-expanded": "https://inspirehep.net/api/literature/1237104?format=json-expanded",
-        "cv": "https://inspirehep.net/api/literature/1237104?format=cv",
-        "citations": "https://inspirehep.net/api/literature/?q=refersto%3Arecid%3A1237104"
-      },
-      "updated": "2026-08-01T14:13:40.412994+00:00",
       "created": "2013-06-06T00:00:00+00:00",
+      "updated": "2026-08-01T14:13:40.412994+00:00",
       "metadata": {
         "publication_info": [
           {
@@ -1300,6 +1303,7 @@
             }
           ],
           "full_name": "Chatrchyan, Serguei",
+          "last_name": "Chatrchyan",
           "ids": [
             {
               "schema": "INSPIRE ID",
@@ -1314,7 +1318,6 @@
               "value": "S.Chatrchyan.1"
             }
           ],
-          "last_name": "Chatrchyan",
           "first_name": "Serguei",
           "recid": 1063896
         },
@@ -1343,20 +1346,20 @@
         ],
         "earliest_date": "2013-06-05"
       },
-      "id": "1237104"
+      "id": "1237104",
+      "links": {
+        "bibtex": "https://inspirehep.net/api/literature/1237104?format=bibtex",
+        "latex-eu": "https://inspirehep.net/api/literature/1237104?format=latex-eu",
+        "latex-us": "https://inspirehep.net/api/literature/1237104?format=latex-us",
+        "json": "https://inspirehep.net/api/literature/1237104?format=json",
+        "json-expanded": "https://inspirehep.net/api/literature/1237104?format=json-expanded",
+        "cv": "https://inspirehep.net/api/literature/1237104?format=cv",
+        "citations": "https://inspirehep.net/api/literature/?q=refersto%3Arecid%3A1237104"
+      }
     },
     {
-      "links": {
-        "bibtex": "https://inspirehep.net/api/literature/1246905?format=bibtex",
-        "latex-eu": "https://inspirehep.net/api/literature/1246905?format=latex-eu",
-        "latex-us": "https://inspirehep.net/api/literature/1246905?format=latex-us",
-        "json": "https://inspirehep.net/api/literature/1246905?format=json",
-        "json-expanded": "https://inspirehep.net/api/literature/1246905?format=json-expanded",
-        "cv": "https://inspirehep.net/api/literature/1246905?format=cv",
-        "citations": "https://inspirehep.net/api/literature/?q=refersto%3Arecid%3A1246905"
-      },
-      "updated": "2026-08-01T14:14:15.543057+00:00",
       "created": "2013-08-08T00:00:00+00:00",
+      "updated": "2026-08-01T14:14:15.543057+00:00",
       "metadata": {
         "publication_info": [
           {
@@ -1370,7 +1373,6 @@
         ],
         "first_author": {
           "full_name": "Chatrchyan, Serguei",
-          "last_name": "Chatrchyan",
           "ids": [
             {
               "schema": "INSPIRE ID",
@@ -1385,6 +1387,7 @@
               "value": "S.Chatrchyan.1"
             }
           ],
+          "last_name": "Chatrchyan",
           "first_name": "Serguei",
           "recid": 1063896
         },
@@ -1414,20 +1417,20 @@
         ],
         "earliest_date": "2013-08-07"
       },
-      "id": "1246905"
+      "id": "1246905",
+      "links": {
+        "bibtex": "https://inspirehep.net/api/literature/1246905?format=bibtex",
+        "latex-eu": "https://inspirehep.net/api/literature/1246905?format=latex-eu",
+        "latex-us": "https://inspirehep.net/api/literature/1246905?format=latex-us",
+        "json": "https://inspirehep.net/api/literature/1246905?format=json",
+        "json-expanded": "https://inspirehep.net/api/literature/1246905?format=json-expanded",
+        "cv": "https://inspirehep.net/api/literature/1246905?format=cv",
+        "citations": "https://inspirehep.net/api/literature/?q=refersto%3Arecid%3A1246905"
+      }
     },
     {
-      "links": {
-        "bibtex": "https://inspirehep.net/api/literature/1215317?format=bibtex",
-        "latex-eu": "https://inspirehep.net/api/literature/1215317?format=latex-eu",
-        "latex-us": "https://inspirehep.net/api/literature/1215317?format=latex-us",
-        "json": "https://inspirehep.net/api/literature/1215317?format=json",
-        "json-expanded": "https://inspirehep.net/api/literature/1215317?format=json-expanded",
-        "cv": "https://inspirehep.net/api/literature/1215317?format=cv",
-        "citations": "https://inspirehep.net/api/literature/?q=refersto%3Arecid%3A1215317"
-      },
-      "updated": "2026-08-01T14:13:28.004327+00:00",
       "created": "2013-01-22T00:00:00+00:00",
+      "updated": "2026-08-01T14:13:28.004327+00:00",
       "metadata": {
         "publication_info": [
           {
@@ -1440,7 +1443,6 @@
         ],
         "first_author": {
           "full_name": "Chatrchyan, Serguei",
-          "last_name": "Chatrchyan",
           "ids": [
             {
               "schema": "INSPIRE ID",
@@ -1455,6 +1457,7 @@
               "value": "S.Chatrchyan.1"
             }
           ],
+          "last_name": "Chatrchyan",
           "first_name": "Serguei",
           "recid": 1063896
         },
@@ -1488,20 +1491,20 @@
         ],
         "earliest_date": "2013-01-20"
       },
-      "id": "1215317"
+      "id": "1215317",
+      "links": {
+        "bibtex": "https://inspirehep.net/api/literature/1215317?format=bibtex",
+        "latex-eu": "https://inspirehep.net/api/literature/1215317?format=latex-eu",
+        "latex-us": "https://inspirehep.net/api/literature/1215317?format=latex-us",
+        "json": "https://inspirehep.net/api/literature/1215317?format=json",
+        "json-expanded": "https://inspirehep.net/api/literature/1215317?format=json-expanded",
+        "cv": "https://inspirehep.net/api/literature/1215317?format=cv",
+        "citations": "https://inspirehep.net/api/literature/?q=refersto%3Arecid%3A1215317"
+      }
     },
     {
-      "links": {
-        "bibtex": "https://inspirehep.net/api/literature/1264662?format=bibtex",
-        "latex-eu": "https://inspirehep.net/api/literature/1264662?format=latex-eu",
-        "latex-us": "https://inspirehep.net/api/literature/1264662?format=latex-us",
-        "json": "https://inspirehep.net/api/literature/1264662?format=json",
-        "json-expanded": "https://inspirehep.net/api/literature/1264662?format=json-expanded",
-        "cv": "https://inspirehep.net/api/literature/1264662?format=cv",
-        "citations": "https://inspirehep.net/api/literature/?q=refersto%3Arecid%3A1264662"
-      },
-      "updated": "2026-08-01T14:14:02.646403+00:00",
       "created": "2013-11-18T00:00:00+00:00",
+      "updated": "2026-08-01T14:14:02.646403+00:00",
       "metadata": {
         "publication_info": [
           {
@@ -1564,20 +1567,20 @@
         ],
         "earliest_date": "2013-11-15"
       },
-      "id": "1264662"
+      "id": "1264662",
+      "links": {
+        "bibtex": "https://inspirehep.net/api/literature/1264662?format=bibtex",
+        "latex-eu": "https://inspirehep.net/api/literature/1264662?format=latex-eu",
+        "latex-us": "https://inspirehep.net/api/literature/1264662?format=latex-us",
+        "json": "https://inspirehep.net/api/literature/1264662?format=json",
+        "json-expanded": "https://inspirehep.net/api/literature/1264662?format=json-expanded",
+        "cv": "https://inspirehep.net/api/literature/1264662?format=cv",
+        "citations": "https://inspirehep.net/api/literature/?q=refersto%3Arecid%3A1264662"
+      }
     },
     {
-      "links": {
-        "bibtex": "https://inspirehep.net/api/literature/1266257?format=bibtex",
-        "latex-eu": "https://inspirehep.net/api/literature/1266257?format=latex-eu",
-        "latex-us": "https://inspirehep.net/api/literature/1266257?format=latex-us",
-        "json": "https://inspirehep.net/api/literature/1266257?format=json",
-        "json-expanded": "https://inspirehep.net/api/literature/1266257?format=json-expanded",
-        "cv": "https://inspirehep.net/api/literature/1266257?format=cv",
-        "citations": "https://inspirehep.net/api/literature/?q=refersto%3Arecid%3A1266257"
-      },
-      "updated": "2026-08-01T14:15:17.656812+00:00",
       "created": "2013-11-27T00:00:00+00:00",
+      "updated": "2026-08-01T14:15:17.656812+00:00",
       "metadata": {
         "publication_info": [
           {
@@ -1604,7 +1607,6 @@
         ],
         "first_author": {
           "full_name": "Chatrchyan, Serguei",
-          "last_name": "Chatrchyan",
           "ids": [
             {
               "schema": "INSPIRE ID",
@@ -1619,6 +1621,7 @@
               "value": "S.Chatrchyan.1"
             }
           ],
+          "last_name": "Chatrchyan",
           "first_name": "Serguei",
           "recid": 1063896
         },
@@ -1656,20 +1659,20 @@
         ],
         "earliest_date": "2013-11-26"
       },
-      "id": "1266257"
+      "id": "1266257",
+      "links": {
+        "bibtex": "https://inspirehep.net/api/literature/1266257?format=bibtex",
+        "latex-eu": "https://inspirehep.net/api/literature/1266257?format=latex-eu",
+        "latex-us": "https://inspirehep.net/api/literature/1266257?format=latex-us",
+        "json": "https://inspirehep.net/api/literature/1266257?format=json",
+        "json-expanded": "https://inspirehep.net/api/literature/1266257?format=json-expanded",
+        "cv": "https://inspirehep.net/api/literature/1266257?format=cv",
+        "citations": "https://inspirehep.net/api/literature/?q=refersto%3Arecid%3A1266257"
+      }
     },
     {
-      "links": {
-        "bibtex": "https://inspirehep.net/api/literature/1267508?format=bibtex",
-        "latex-eu": "https://inspirehep.net/api/literature/1267508?format=latex-eu",
-        "latex-us": "https://inspirehep.net/api/literature/1267508?format=latex-us",
-        "json": "https://inspirehep.net/api/literature/1267508?format=json",
-        "json-expanded": "https://inspirehep.net/api/literature/1267508?format=json-expanded",
-        "cv": "https://inspirehep.net/api/literature/1267508?format=cv",
-        "citations": "https://inspirehep.net/api/literature/?q=refersto%3Arecid%3A1267508"
-      },
-      "updated": "2026-08-01T14:14:24.914449+00:00",
       "created": "2013-12-05T00:00:00+00:00",
+      "updated": "2026-08-01T14:14:24.914449+00:00",
       "metadata": {
         "publication_info": [
           {
@@ -1684,14 +1687,7 @@
           }
         ],
         "first_author": {
-          "affiliations_identifiers": [
-            {
-              "schema": "ROR",
-              "value": "https://ror.org/00ad27c73"
-            }
-          ],
           "full_name": "Chatrchyan, Serguei",
-          "last_name": "Chatrchyan",
           "ids": [
             {
               "schema": "INSPIRE ID",
@@ -1706,6 +1702,7 @@
               "value": "S.Chatrchyan.1"
             }
           ],
+          "last_name": "Chatrchyan",
           "first_name": "Serguei",
           "recid": 1063896
         },
@@ -1735,9 +1732,75 @@
         ],
         "earliest_date": "2013-12-04"
       },
-      "id": "1267508"
+      "id": "1267508",
+      "links": {
+        "bibtex": "https://inspirehep.net/api/literature/1267508?format=bibtex",
+        "latex-eu": "https://inspirehep.net/api/literature/1267508?format=latex-eu",
+        "latex-us": "https://inspirehep.net/api/literature/1267508?format=latex-us",
+        "json": "https://inspirehep.net/api/literature/1267508?format=json",
+        "json-expanded": "https://inspirehep.net/api/literature/1267508?format=json-expanded",
+        "cv": "https://inspirehep.net/api/literature/1267508?format=cv",
+        "citations": "https://inspirehep.net/api/literature/?q=refersto%3Arecid%3A1267508"
+      }
     },
     {
+      "created": "2014-05-30T00:00:00+00:00",
+      "updated": "2026-08-01T14:14:47.554860+00:00",
+      "metadata": {
+        "publication_info": [
+          {
+            "journal_volume": "74",
+            "artid": "3036",
+            "year": 2014,
+            "page_start": "3036",
+            "journal_issue": "9",
+            "journal_title": "Eur.Phys.J.C"
+          }
+        ],
+        "first_author": {
+          "full_name": "Khachatryan, Vardan",
+          "ids": [
+            {
+              "schema": "INSPIRE ID",
+              "value": "INSPIRE-00314584"
+            },
+            {
+              "schema": "CERN",
+              "value": "CERN-667227"
+            },
+            {
+              "schema": "INSPIRE BAI",
+              "value": "V.Khachatryan.1"
+            }
+          ],
+          "last_name": "Khachatryan",
+          "first_name": "Vardan",
+          "recid": 1064492
+        },
+        "control_number": 1298508,
+        "dois": [
+          {
+            "source": "bibmatch",
+            "value": "10.1140/epjc/s10052-014-3036-7"
+          }
+        ],
+        "arxiv_eprints": [
+          {
+            "categories": [
+              "hep-ex"
+            ],
+            "value": "1405.7570"
+          }
+        ],
+        "titles": [
+          {
+            "source": "arXiv",
+            "title": "Searches for Electroweak Production of Charginos, Neutralinos, and Sleptons Decaying to Leptons and W, Z, and Higgs Bosons in pp Collisions at 8 TeV"
+          }
+        ],
+        "earliest_date": "2014-05-29"
+      },
+      "id": "1298508",
       "links": {
         "bibtex": "https://inspirehep.net/api/literature/1298508?format=bibtex",
         "latex-eu": "https://inspirehep.net/api/literature/1298508?format=latex-eu",
@@ -1746,16 +1809,18 @@
         "json-expanded": "https://inspirehep.net/api/literature/1298508?format=json-expanded",
         "cv": "https://inspirehep.net/api/literature/1298508?format=cv",
         "citations": "https://inspirehep.net/api/literature/?q=refersto%3Arecid%3A1298508"
-      },
-      "updated": "2026-08-01T14:14:47.554860+00:00",
-      "created": "2014-05-30T00:00:00+00:00",
+      }
+    },
+    {
+      "created": "2014-07-01T00:00:00+00:00",
+      "updated": "2026-08-01T14:15:14.245141+00:00",
       "metadata": {
         "publication_info": [
           {
             "journal_volume": "74",
-            "artid": "3036",
+            "artid": "3060",
             "year": 2014,
-            "page_start": "3036",
+            "page_start": "3060",
             "journal_issue": "9",
             "journal_title": "Eur.Phys.J.C"
           }
@@ -1786,74 +1851,6 @@
           "first_name": "Vardan",
           "recid": 1064492
         },
-        "control_number": 1298508,
-        "dois": [
-          {
-            "source": "bibmatch",
-            "value": "10.1140/epjc/s10052-014-3036-7"
-          }
-        ],
-        "arxiv_eprints": [
-          {
-            "categories": [
-              "hep-ex"
-            ],
-            "value": "1405.7570"
-          }
-        ],
-        "titles": [
-          {
-            "source": "arXiv",
-            "title": "Searches for Electroweak Production of Charginos, Neutralinos, and Sleptons Decaying to Leptons and W, Z, and Higgs Bosons in pp Collisions at 8 TeV"
-          }
-        ],
-        "earliest_date": "2014-05-29"
-      },
-      "id": "1298508"
-    },
-    {
-      "links": {
-        "bibtex": "https://inspirehep.net/api/literature/1303904?format=bibtex",
-        "latex-eu": "https://inspirehep.net/api/literature/1303904?format=latex-eu",
-        "latex-us": "https://inspirehep.net/api/literature/1303904?format=latex-us",
-        "json": "https://inspirehep.net/api/literature/1303904?format=json",
-        "json-expanded": "https://inspirehep.net/api/literature/1303904?format=json-expanded",
-        "cv": "https://inspirehep.net/api/literature/1303904?format=cv",
-        "citations": "https://inspirehep.net/api/literature/?q=refersto%3Arecid%3A1303904"
-      },
-      "updated": "2026-08-01T14:15:14.245141+00:00",
-      "created": "2014-07-01T00:00:00+00:00",
-      "metadata": {
-        "publication_info": [
-          {
-            "journal_volume": "74",
-            "artid": "3060",
-            "year": 2014,
-            "page_start": "3060",
-            "journal_issue": "9",
-            "journal_title": "Eur.Phys.J.C"
-          }
-        ],
-        "first_author": {
-          "full_name": "Khachatryan, Vardan",
-          "ids": [
-            {
-              "schema": "INSPIRE ID",
-              "value": "INSPIRE-00314584"
-            },
-            {
-              "schema": "CERN",
-              "value": "CERN-667227"
-            },
-            {
-              "schema": "INSPIRE BAI",
-              "value": "V.Khachatryan.1"
-            }
-          ],
-          "last_name": "Khachatryan",
-          "first_name": "Vardan",
-          "recid": 1064492
-        },
         "control_number": 1303904,
         "dois": [
           {
@@ -1880,20 +1877,20 @@
         ],
         "earliest_date": "2014-06-30"
       },
-      "id": "1303904"
+      "id": "1303904",
+      "links": {
+        "bibtex": "https://inspirehep.net/api/literature/1303904?format=bibtex",
+        "latex-eu": "https://inspirehep.net/api/literature/1303904?format=latex-eu",
+        "latex-us": "https://inspirehep.net/api/literature/1303904?format=latex-us",
+        "json": "https://inspirehep.net/api/literature/1303904?format=json",
+        "json-expanded": "https://inspirehep.net/api/literature/1303904?format=json-expanded",
+        "cv": "https://inspirehep.net/api/literature/1303904?format=cv",
+        "citations": "https://inspirehep.net/api/literature/?q=refersto%3Arecid%3A1303904"
+      }
     },
     {
-      "links": {
-        "bibtex": "https://inspirehep.net/api/literature/1315820?format=bibtex",
-        "latex-eu": "https://inspirehep.net/api/literature/1315820?format=latex-eu",
-        "latex-us": "https://inspirehep.net/api/literature/1315820?format=latex-us",
-        "json": "https://inspirehep.net/api/literature/1315820?format=json",
-        "json-expanded": "https://inspirehep.net/api/literature/1315820?format=json-expanded",
-        "cv": "https://inspirehep.net/api/literature/1315820?format=cv",
-        "citations": "https://inspirehep.net/api/literature/?q=refersto%3Arecid%3A1315820"
-      },
-      "updated": "2026-08-01T14:17:44.075688+00:00",
       "created": "2014-09-11T00:00:00+00:00",
+      "updated": "2026-08-01T14:17:44.075688+00:00",
       "metadata": {
         "publication_info": [
           {
@@ -1953,20 +1950,20 @@
         ],
         "earliest_date": "2014-09-10"
       },
-      "id": "1315820"
+      "id": "1315820",
+      "links": {
+        "bibtex": "https://inspirehep.net/api/literature/1315820?format=bibtex",
+        "latex-eu": "https://inspirehep.net/api/literature/1315820?format=latex-eu",
+        "latex-us": "https://inspirehep.net/api/literature/1315820?format=latex-us",
+        "json": "https://inspirehep.net/api/literature/1315820?format=json",
+        "json-expanded": "https://inspirehep.net/api/literature/1315820?format=json-expanded",
+        "cv": "https://inspirehep.net/api/literature/1315820?format=cv",
+        "citations": "https://inspirehep.net/api/literature/?q=refersto%3Arecid%3A1315820"
+      }
     },
     {
-      "links": {
-        "bibtex": "https://inspirehep.net/api/literature/1281538?format=bibtex",
-        "latex-eu": "https://inspirehep.net/api/literature/1281538?format=latex-eu",
-        "latex-us": "https://inspirehep.net/api/literature/1281538?format=latex-us",
-        "json": "https://inspirehep.net/api/literature/1281538?format=json",
-        "json-expanded": "https://inspirehep.net/api/literature/1281538?format=json-expanded",
-        "cv": "https://inspirehep.net/api/literature/1281538?format=cv",
-        "citations": "https://inspirehep.net/api/literature/?q=refersto%3Arecid%3A1281538"
-      },
-      "updated": "2026-08-01T14:14:00.959700+00:00",
       "created": "2014-02-18T00:00:00+00:00",
+      "updated": "2026-08-01T14:14:00.959700+00:00",
       "metadata": {
         "publication_info": [
           {
@@ -2025,20 +2022,20 @@
         ],
         "earliest_date": "2014-02-16"
       },
-      "id": "1281538"
+      "id": "1281538",
+      "links": {
+        "bibtex": "https://inspirehep.net/api/literature/1281538?format=bibtex",
+        "latex-eu": "https://inspirehep.net/api/literature/1281538?format=latex-eu",
+        "latex-us": "https://inspirehep.net/api/literature/1281538?format=latex-us",
+        "json": "https://inspirehep.net/api/literature/1281538?format=json",
+        "json-expanded": "https://inspirehep.net/api/literature/1281538?format=json-expanded",
+        "cv": "https://inspirehep.net/api/literature/1281538?format=cv",
+        "citations": "https://inspirehep.net/api/literature/?q=refersto%3Arecid%3A1281538"
+      }
     },
     {
-      "links": {
-        "bibtex": "https://inspirehep.net/api/literature/1323444?format=bibtex",
-        "latex-eu": "https://inspirehep.net/api/literature/1323444?format=latex-eu",
-        "latex-us": "https://inspirehep.net/api/literature/1323444?format=latex-us",
-        "json": "https://inspirehep.net/api/literature/1323444?format=json",
-        "json-expanded": "https://inspirehep.net/api/literature/1323444?format=json-expanded",
-        "cv": "https://inspirehep.net/api/literature/1323444?format=cv",
-        "citations": "https://inspirehep.net/api/literature/?q=refersto%3Arecid%3A1323444"
-      },
-      "updated": "2026-08-01T14:15:26.842484+00:00",
       "created": "2014-10-24T00:00:00+00:00",
+      "updated": "2026-08-01T14:15:26.842484+00:00",
       "metadata": {
         "publication_info": [
           {
@@ -2053,14 +2050,7 @@
           }
         ],
         "first_author": {
-          "affiliations_identifiers": [
-            {
-              "schema": "ROR",
-              "value": "https://ror.org/00ad27c73"
-            }
-          ],
           "full_name": "Khachatryan, Vardan",
-          "last_name": "Khachatryan",
           "ids": [
             {
               "schema": "INSPIRE ID",
@@ -2075,6 +2065,7 @@
               "value": "V.Khachatryan.1"
             }
           ],
+          "last_name": "Khachatryan",
           "first_name": "Vardan",
           "recid": 1064492
         },
@@ -2100,20 +2091,20 @@
         ],
         "earliest_date": "2014-10-23"
       },
-      "id": "1323444"
+      "id": "1323444",
+      "links": {
+        "bibtex": "https://inspirehep.net/api/literature/1323444?format=bibtex",
+        "latex-eu": "https://inspirehep.net/api/literature/1323444?format=latex-eu",
+        "latex-us": "https://inspirehep.net/api/literature/1323444?format=latex-us",
+        "json": "https://inspirehep.net/api/literature/1323444?format=json",
+        "json-expanded": "https://inspirehep.net/api/literature/1323444?format=json-expanded",
+        "cv": "https://inspirehep.net/api/literature/1323444?format=cv",
+        "citations": "https://inspirehep.net/api/literature/?q=refersto%3Arecid%3A1323444"
+      }
     },
     {
-      "links": {
-        "bibtex": "https://inspirehep.net/api/literature/1328493?format=bibtex",
-        "latex-eu": "https://inspirehep.net/api/literature/1328493?format=latex-eu",
-        "latex-us": "https://inspirehep.net/api/literature/1328493?format=latex-us",
-        "json": "https://inspirehep.net/api/literature/1328493?format=json",
-        "json-expanded": "https://inspirehep.net/api/literature/1328493?format=json-expanded",
-        "cv": "https://inspirehep.net/api/literature/1328493?format=cv",
-        "citations": "https://inspirehep.net/api/literature/?q=refersto%3Arecid%3A1328493"
-      },
-      "updated": "2026-09-01T11:35:37.684566+00:00",
       "created": "2014-11-18T00:00:00+00:00",
+      "updated": "2026-09-01T11:35:37.684566+00:00",
       "metadata": {
         "publication_info": [
           {
@@ -2128,14 +2119,7 @@
           }
         ],
         "first_author": {
-          "affiliations_identifiers": [
-            {
-              "schema": "ROR",
-              "value": "https://ror.org/00ad27c73"
-            }
-          ],
           "full_name": "Khachatryan, Vardan",
-          "last_name": "Khachatryan",
           "ids": [
             {
               "schema": "INSPIRE ID",
@@ -2150,6 +2134,7 @@
               "value": "V.Khachatryan.1"
             }
           ],
+          "last_name": "Khachatryan",
           "first_name": "Vardan",
           "recid": 1064492
         },
@@ -2176,9 +2161,20 @@
         ],
         "earliest_date": "2014-11-17"
       },
-      "id": "1328493"
+      "id": "1328493",
+      "links": {
+        "bibtex": "https://inspirehep.net/api/literature/1328493?format=bibtex",
+        "latex-eu": "https://inspirehep.net/api/literature/1328493?format=latex-eu",
+        "latex-us": "https://inspirehep.net/api/literature/1328493?format=latex-us",
+        "json": "https://inspirehep.net/api/literature/1328493?format=json",
+        "json-expanded": "https://inspirehep.net/api/literature/1328493?format=json-expanded",
+        "cv": "https://inspirehep.net/api/literature/1328493?format=cv",
+        "citations": "https://inspirehep.net/api/literature/?q=refersto%3Arecid%3A1328493"
+      }
     },
     {
+      "updated": "2026-08-01T14:15:25.130593+00:00",
+      "created": "2015-02-24T00:00:00+00:00",
       "id": "1345823",
       "metadata": {
         "publication_info": [
@@ -2250,7 +2246,6 @@
         ],
         "earliest_date": "2015-02-20"
       },
-      "updated": "2026-08-01T14:15:25.130593+00:00",
       "links": {
         "bibtex": "https://inspirehep.net/api/literature/1345823?format=bibtex",
         "latex-eu": "https://inspirehep.net/api/literature/1345823?format=latex-eu",
@@ -2259,10 +2254,11 @@
         "json-expanded": "https://inspirehep.net/api/literature/1345823?format=json-expanded",
         "cv": "https://inspirehep.net/api/literature/1345823?format=cv",
         "citations": "https://inspirehep.net/api/literature/?q=refersto%3Arecid%3A1345823"
-      },
-      "created": "2015-02-24T00:00:00+00:00"
+      }
     },
     {
+      "updated": "2026-08-01T14:15:57.911003+00:00",
+      "created": "2015-07-14T00:00:00+00:00",
       "id": "1382594",
       "metadata": {
         "publication_info": [
@@ -2276,8 +2272,13 @@
           }
         ],
         "first_author": {
+          "affiliations_identifiers": [
+            {
+              "schema": "ROR",
+              "value": "https://ror.org/00ad27c73"
+            }
+          ],
           "full_name": "Khachatryan, Vardan",
-          "last_name": "Khachatryan",
           "ids": [
             {
               "schema": "INSPIRE ID",
@@ -2292,6 +2293,7 @@
               "value": "V.Khachatryan.1"
             }
           ],
+          "last_name": "Khachatryan",
           "first_name": "Vardan",
           "recid": 1064492
         },
@@ -2321,7 +2323,6 @@
         ],
         "earliest_date": "2015-07-12"
       },
-      "updated": "2026-08-01T14:15:57.911003+00:00",
       "links": {
         "bibtex": "https://inspirehep.net/api/literature/1382594?format=bibtex",
         "latex-eu": "https://inspirehep.net/api/literature/1382594?format=latex-eu",
@@ -2330,10 +2331,11 @@
         "json-expanded": "https://inspirehep.net/api/literature/1382594?format=json-expanded",
         "cv": "https://inspirehep.net/api/literature/1382594?format=cv",
         "citations": "https://inspirehep.net/api/literature/?q=refersto%3Arecid%3A1382594"
-      },
-      "created": "2015-07-14T00:00:00+00:00"
+      }
     },
     {
+      "updated": "2026-08-31T01:40:45.349679+00:00",
+      "created": "2016-03-15T00:00:00+00:00",
       "id": "1427411",
       "metadata": {
         "publication_info": [
@@ -2349,14 +2351,7 @@
           }
         ],
         "first_author": {
-          "affiliations_identifiers": [
-            {
-              "schema": "ROR",
-              "value": "https://ror.org/00ad27c73"
-            }
-          ],
           "full_name": "Khachatryan, Vardan",
-          "last_name": "Khachatryan",
           "ids": [
             {
               "schema": "INSPIRE ID",
@@ -2371,6 +2366,7 @@
               "value": "V.Khachatryan.1"
             }
           ],
+          "last_name": "Khachatryan",
           "first_name": "Vardan",
           "recid": 1064492
         },
@@ -2400,7 +2396,6 @@
         ],
         "earliest_date": "2016-03-13"
       },
-      "updated": "2026-08-31T01:40:45.349679+00:00",
       "links": {
         "bibtex": "https://inspirehep.net/api/literature/1427411?format=bibtex",
         "latex-eu": "https://inspirehep.net/api/literature/1427411?format=latex-eu",
@@ -2409,10 +2404,11 @@
         "json-expanded": "https://inspirehep.net/api/literature/1427411?format=json-expanded",
         "cv": "https://inspirehep.net/api/literature/1427411?format=cv",
         "citations": "https://inspirehep.net/api/literature/?q=refersto%3Arecid%3A1427411"
-      },
-      "created": "2016-03-15T00:00:00+00:00"
+      }
     },
     {
+      "updated": "2026-08-31T01:38:58.221299+00:00",
+      "created": "2016-07-05T00:00:00+00:00",
       "id": "1473675",
       "metadata": {
         "publication_info": [
@@ -2439,7 +2435,6 @@
             }
           ],
           "full_name": "Khachatryan, Vardan",
-          "last_name": "Khachatryan",
           "ids": [
             {
               "schema": "INSPIRE ID",
@@ -2454,6 +2449,7 @@
               "value": "V.Khachatryan.1"
             }
           ],
+          "last_name": "Khachatryan",
           "first_name": "Vardan",
           "recid": 1064492
         },
@@ -2480,7 +2476,6 @@
         ],
         "earliest_date": "2016-07-04"
       },
-      "updated": "2026-08-31T01:38:58.221299+00:00",
       "links": {
         "bibtex": "https://inspirehep.net/api/literature/1473675?format=bibtex",
         "latex-eu": "https://inspirehep.net/api/literature/1473675?format=latex-eu",
@@ -2489,10 +2484,11 @@
         "json-expanded": "https://inspirehep.net/api/literature/1473675?format=json-expanded",
         "cv": "https://inspirehep.net/api/literature/1473675?format=cv",
         "citations": "https://inspirehep.net/api/literature/?q=refersto%3Arecid%3A1473675"
-      },
-      "created": "2016-07-05T00:00:00+00:00"
+      }
     },
     {
+      "updated": "2026-08-31T01:39:48.870154+00:00",
+      "created": "2016-05-11T00:00:00+00:00",
       "id": "1456935",
       "metadata": {
         "publication_info": [
@@ -2551,7 +2547,6 @@
         ],
         "earliest_date": "2016-05-10"
       },
-      "updated": "2026-08-31T01:39:48.870154+00:00",
       "links": {
         "bibtex": "https://inspirehep.net/api/literature/1456935?format=bibtex",
         "latex-eu": "https://inspirehep.net/api/literature/1456935?format=latex-eu",
@@ -2560,10 +2555,11 @@
         "json-expanded": "https://inspirehep.net/api/literature/1456935?format=json-expanded",
         "cv": "https://inspirehep.net/api/literature/1456935?format=cv",
         "citations": "https://inspirehep.net/api/literature/?q=refersto%3Arecid%3A1456935"
-      },
-      "created": "2016-05-11T00:00:00+00:00"
+      }
     },
     {
+      "updated": "2026-08-01T14:16:41.288779+00:00",
+      "created": "2016-01-07T00:00:00+00:00",
       "id": "1413748",
       "metadata": {
         "publication_info": [
@@ -2607,7 +2603,6 @@
         ],
         "earliest_date": "2016-01-06"
       },
-      "updated": "2026-08-01T14:16:41.288779+00:00",
       "links": {
         "bibtex": "https://inspirehep.net/api/literature/1413748?format=bibtex",
         "latex-eu": "https://inspirehep.net/api/literature/1413748?format=latex-eu",
@@ -2616,10 +2611,11 @@
         "json-expanded": "https://inspirehep.net/api/literature/1413748?format=json-expanded",
         "cv": "https://inspirehep.net/api/literature/1413748?format=cv",
         "citations": "https://inspirehep.net/api/literature/?q=refersto%3Arecid%3A1413748"
-      },
-      "created": "2016-01-07T00:00:00+00:00"
+      }
     },
     {
+      "updated": "2026-08-31T01:40:38.942832+00:00",
+      "created": "2016-03-22T00:00:00+00:00",
       "id": "1430892",
       "metadata": {
         "publication_info": [
@@ -2633,7 +2629,6 @@
         ],
         "first_author": {
           "full_name": "Khachatryan, Vardan",
-          "last_name": "Khachatryan",
           "ids": [
             {
               "schema": "INSPIRE ID",
@@ -2648,6 +2643,7 @@
               "value": "V.Khachatryan.1"
             }
           ],
+          "last_name": "Khachatryan",
           "first_name": "Vardan",
           "recid": 1064492
         },
@@ -2677,7 +2673,6 @@
         ],
         "earliest_date": "2016-03-20"
       },
-      "updated": "2026-08-31T01:40:38.942832+00:00",
       "links": {
         "bibtex": "https://inspirehep.net/api/literature/1430892?format=bibtex",
         "latex-eu": "https://inspirehep.net/api/literature/1430892?format=latex-eu",
@@ -2686,10 +2681,11 @@
         "json-expanded": "https://inspirehep.net/api/literature/1430892?format=json-expanded",
         "cv": "https://inspirehep.net/api/literature/1430892?format=cv",
         "citations": "https://inspirehep.net/api/literature/?q=refersto%3Arecid%3A1430892"
-      },
-      "created": "2016-03-22T00:00:00+00:00"
+      }
     },
     {
+      "updated": "2026-08-31T01:42:52.580770+00:00",
+      "created": "2016-12-13T00:00:00+00:00",
       "id": "1502925",
       "metadata": {
         "publication_info": [
@@ -2763,7 +2759,6 @@
         ],
         "earliest_date": "2016-12-12"
       },
-      "updated": "2026-08-31T01:42:52.580770+00:00",
       "links": {
         "bibtex": "https://inspirehep.net/api/literature/1502925?format=bibtex",
         "latex-eu": "https://inspirehep.net/api/literature/1502925?format=latex-eu",
@@ -2772,10 +2767,11 @@
         "json-expanded": "https://inspirehep.net/api/literature/1502925?format=json-expanded",
         "cv": "https://inspirehep.net/api/literature/1502925?format=cv",
         "citations": "https://inspirehep.net/api/literature/?q=refersto%3Arecid%3A1502925"
-      },
-      "created": "2016-12-13T00:00:00+00:00"
+      }
     },
     {
+      "updated": "2026-08-31T01:38:54.577626+00:00",
+      "id": "1605128",
       "created": "2017-06-15T00:00:00+00:00",
       "links": {
         "bibtex": "https://inspirehep.net/api/literature/1605128?format=bibtex",
@@ -2786,7 +2782,6 @@
         "cv": "https://inspirehep.net/api/literature/1605128?format=cv",
         "citations": "https://inspirehep.net/api/literature/?q=refersto%3Arecid%3A1605128"
       },
-      "updated": "2026-08-31T01:38:54.577626+00:00",
       "metadata": {
         "publication_info": [
           {
@@ -2859,10 +2854,11 @@
           }
         ],
         "earliest_date": "2017-06-14"
-      },
-      "id": "1605128"
+      }
     },
     {
+      "updated": "2026-08-31T01:38:21.847937+00:00",
+      "id": "1608161",
       "created": "2017-07-03T00:00:00+00:00",
       "links": {
         "bibtex": "https://inspirehep.net/api/literature/1608161?format=bibtex",
@@ -2873,7 +2869,6 @@
         "cv": "https://inspirehep.net/api/literature/1608161?format=cv",
         "citations": "https://inspirehep.net/api/literature/?q=refersto%3Arecid%3A1608161"
       },
-      "updated": "2026-08-31T01:38:21.847937+00:00",
       "metadata": {
         "publication_info": [
           {
@@ -2946,10 +2941,11 @@
           }
         ],
         "earliest_date": "2017-06-29"
-      },
-      "id": "1608161"
+      }
     },
     {
+      "updated": "2026-08-31T01:40:04.440278+00:00",
+      "id": "1599400",
       "created": "2017-05-15T00:00:00+00:00",
       "links": {
         "bibtex": "https://inspirehep.net/api/literature/1599400?format=bibtex",
@@ -2960,7 +2956,6 @@
         "cv": "https://inspirehep.net/api/literature/1599400?format=cv",
         "citations": "https://inspirehep.net/api/literature/?q=refersto%3Arecid%3A1599400"
       },
-      "updated": "2026-08-31T01:40:04.440278+00:00",
       "metadata": {
         "publication_info": [
           {
@@ -2984,7 +2979,6 @@
             }
           ],
           "full_name": "Sirunyan, Albert M",
-          "last_name": "Sirunyan",
           "ids": [
             {
               "schema": "INSPIRE ID",
@@ -2995,6 +2989,7 @@
               "value": "A.M.Sirunyan.1"
             }
           ],
+          "last_name": "Sirunyan",
           "first_name": "Albert M",
           "recid": 1064002
         },
@@ -3027,10 +3022,11 @@
           }
         ],
         "earliest_date": "2017-05-12"
-      },
-      "id": "1599400"
+      }
     },
     {
+      "updated": "2026-08-31T01:39:37.098659+00:00",
+      "id": "1594731",
       "created": "2017-04-25T00:00:00+00:00",
       "links": {
         "bibtex": "https://inspirehep.net/api/literature/1594731?format=bibtex",
@@ -3041,7 +3037,6 @@
         "cv": "https://inspirehep.net/api/literature/1594731?format=cv",
         "citations": "https://inspirehep.net/api/literature/?q=refersto%3Arecid%3A1594731"
       },
-      "updated": "2026-08-31T01:39:37.098659+00:00",
       "metadata": {
         "publication_info": [
           {
@@ -3112,10 +3107,11 @@
           }
         ],
         "earliest_date": "2017-04-24"
-      },
-      "id": "1594731"
+      }
     },
     {
+      "updated": "2026-08-31T01:40:46.520722+00:00",
+      "id": "1625745",
       "created": "2017-09-27T00:00:00+00:00",
       "links": {
         "bibtex": "https://inspirehep.net/api/literature/1625745?format=bibtex",
@@ -3126,7 +3122,6 @@
         "cv": "https://inspirehep.net/api/literature/1625745?format=cv",
         "citations": "https://inspirehep.net/api/literature/?q=refersto%3Arecid%3A1625745"
       },
-      "updated": "2026-08-31T01:40:46.520722+00:00",
       "metadata": {
         "publication_info": [
           {
@@ -3154,6 +3149,7 @@
             }
           ],
           "full_name": "Sirunyan, Albert M",
+          "last_name": "Sirunyan",
           "ids": [
             {
               "schema": "INSPIRE ID",
@@ -3168,7 +3164,6 @@
               "value": "A.M.Sirunyan.1"
             }
           ],
-          "last_name": "Sirunyan",
           "first_name": "Albert M",
           "recid": 1064002
         },
@@ -3206,10 +3201,11 @@
           }
         ],
         "earliest_date": "2017-09-26"
-      },
-      "id": "1625745"
+      }
     },
     {
+      "updated": "2026-08-31T01:42:10.372792+00:00",
+      "id": "1633423",
       "created": "2017-10-31T00:00:00+00:00",
       "links": {
         "bibtex": "https://inspirehep.net/api/literature/1633423?format=bibtex",
@@ -3220,7 +3216,6 @@
         "cv": "https://inspirehep.net/api/literature/1633423?format=cv",
         "citations": "https://inspirehep.net/api/literature/?q=refersto%3Arecid%3A1633423"
       },
-      "updated": "2026-08-31T01:42:10.372792+00:00",
       "metadata": {
         "publication_info": [
           {
@@ -3245,7 +3240,6 @@
             }
           ],
           "full_name": "Sirunyan, Albert M",
-          "last_name": "Sirunyan",
           "ids": [
             {
               "schema": "INSPIRE ID",
@@ -3260,6 +3254,7 @@
               "value": "A.M.Sirunyan.1"
             }
           ],
+          "last_name": "Sirunyan",
           "first_name": "Albert M",
           "recid": 1064002
         },
@@ -3288,10 +3283,11 @@
           }
         ],
         "earliest_date": "2017-10-29"
-      },
-      "id": "1633423"
+      }
     },
     {
+      "updated": "2026-08-31T01:42:59.515556+00:00",
+      "id": "1650462",
       "created": "2018-01-26T00:00:00+00:00",
       "links": {
         "bibtex": "https://inspirehep.net/api/literature/1650462?format=bibtex",
@@ -3302,7 +3298,6 @@
         "cv": "https://inspirehep.net/api/literature/1650462?format=cv",
         "citations": "https://inspirehep.net/api/literature/?q=refersto%3Arecid%3A1650462"
       },
-      "updated": "2026-08-31T01:42:59.515556+00:00",
       "metadata": {
         "publication_info": [
           {
@@ -3372,10 +3367,11 @@
           }
         ],
         "earliest_date": "2018-01-25"
-      },
-      "id": "1650462"
+      }
     },
     {
+      "updated": "2026-08-31T01:39:25.292677+00:00",
+      "id": "1647947",
       "created": "2018-01-15T00:00:00+00:00",
       "links": {
         "bibtex": "https://inspirehep.net/api/literature/1647947?format=bibtex",
@@ -3386,7 +3382,6 @@
         "cv": "https://inspirehep.net/api/literature/1647947?format=cv",
         "citations": "https://inspirehep.net/api/literature/?q=refersto%3Arecid%3A1647947"
       },
-      "updated": "2026-08-31T01:39:25.292677+00:00",
       "metadata": {
         "publication_info": [
           {
@@ -3441,11 +3436,21 @@
           }
         ],
         "earliest_date": "2018-01-11"
-      },
-      "id": "1647947"
+      }
     },
     {
+      "updated": "2026-08-31T01:35:22.150871+00:00",
       "id": "1703980",
+      "links": {
+        "bibtex": "https://inspirehep.net/api/literature/1703980?format=bibtex",
+        "latex-eu": "https://inspirehep.net/api/literature/1703980?format=latex-eu",
+        "latex-us": "https://inspirehep.net/api/literature/1703980?format=latex-us",
+        "json": "https://inspirehep.net/api/literature/1703980?format=json",
+        "json-expanded": "https://inspirehep.net/api/literature/1703980?format=json-expanded",
+        "cv": "https://inspirehep.net/api/literature/1703980?format=cv",
+        "citations": "https://inspirehep.net/api/literature/?q=refersto%3Arecid%3A1703980"
+      },
+      "created": "2018-11-19T00:00:00+00:00",
       "metadata": {
         "publication_info": [
           {
@@ -3469,7 +3474,6 @@
             }
           ],
           "full_name": "Sirunyan, Albert M",
-          "last_name": "Sirunyan",
           "ids": [
             {
               "schema": "INSPIRE ID",
@@ -3484,6 +3488,7 @@
               "value": "A.M.Sirunyan.1"
             }
           ],
+          "last_name": "Sirunyan",
           "first_name": "Albert M",
           "recid": 1064002
         },
@@ -3509,21 +3514,21 @@
           }
         ],
         "earliest_date": "2018-11-15"
-      },
-      "updated": "2026-08-31T01:35:22.150871+00:00",
-      "links": {
-        "bibtex": "https://inspirehep.net/api/literature/1703980?format=bibtex",
-        "latex-eu": "https://inspirehep.net/api/literature/1703980?format=latex-eu",
-        "latex-us": "https://inspirehep.net/api/literature/1703980?format=latex-us",
-        "json": "https://inspirehep.net/api/literature/1703980?format=json",
-        "json-expanded": "https://inspirehep.net/api/literature/1703980?format=json-expanded",
-        "cv": "https://inspirehep.net/api/literature/1703980?format=cv",
-        "citations": "https://inspirehep.net/api/literature/?q=refersto%3Arecid%3A1703980"
-      },
-      "created": "2018-11-19T00:00:00+00:00"
+      }
     },
     {
+      "updated": "2026-08-31T01:39:56.574472+00:00",
       "id": "1734235",
+      "links": {
+        "bibtex": "https://inspirehep.net/api/literature/1734235?format=bibtex",
+        "latex-eu": "https://inspirehep.net/api/literature/1734235?format=latex-eu",
+        "latex-us": "https://inspirehep.net/api/literature/1734235?format=latex-us",
+        "json": "https://inspirehep.net/api/literature/1734235?format=json",
+        "json-expanded": "https://inspirehep.net/api/literature/1734235?format=json-expanded",
+        "cv": "https://inspirehep.net/api/literature/1734235?format=cv",
+        "citations": "https://inspirehep.net/api/literature/?q=refersto%3Arecid%3A1734235"
+      },
+      "created": "2019-05-13T00:00:00+00:00",
       "metadata": {
         "publication_info": [
           {
@@ -3582,21 +3587,21 @@
           }
         ],
         "earliest_date": "2019-05-10"
-      },
-      "updated": "2026-08-31T01:39:56.574472+00:00",
-      "links": {
-        "bibtex": "https://inspirehep.net/api/literature/1734235?format=bibtex",
-        "latex-eu": "https://inspirehep.net/api/literature/1734235?format=latex-eu",
-        "latex-us": "https://inspirehep.net/api/literature/1734235?format=latex-us",
-        "json": "https://inspirehep.net/api/literature/1734235?format=json",
-        "json-expanded": "https://inspirehep.net/api/literature/1734235?format=json-expanded",
-        "cv": "https://inspirehep.net/api/literature/1734235?format=cv",
-        "citations": "https://inspirehep.net/api/literature/?q=refersto%3Arecid%3A1734235"
-      },
-      "created": "2019-05-13T00:00:00+00:00"
+      }
     },
     {
+      "updated": "2026-08-31T01:35:33.461276+00:00",
       "id": "1747886",
+      "links": {
+        "bibtex": "https://inspirehep.net/api/literature/1747886?format=bibtex",
+        "latex-eu": "https://inspirehep.net/api/literature/1747886?format=latex-eu",
+        "latex-us": "https://inspirehep.net/api/literature/1747886?format=latex-us",
+        "json": "https://inspirehep.net/api/literature/1747886?format=json",
+        "json-expanded": "https://inspirehep.net/api/literature/1747886?format=json-expanded",
+        "cv": "https://inspirehep.net/api/literature/1747886?format=cv",
+        "citations": "https://inspirehep.net/api/literature/?q=refersto%3Arecid%3A1747886"
+      },
+      "created": "2019-08-06T00:00:00+00:00",
       "metadata": {
         "publication_info": [
           {
@@ -3635,7 +3640,6 @@
             }
           ],
           "full_name": "Sirunyan, Albert M",
-          "last_name": "Sirunyan",
           "ids": [
             {
               "schema": "INSPIRE ID",
@@ -3650,6 +3654,7 @@
               "value": "A.M.Sirunyan.1"
             }
           ],
+          "last_name": "Sirunyan",
           "first_name": "Albert M",
           "recid": 1064002
         },
@@ -3685,31 +3690,9 @@
           }
         ],
         "earliest_date": "2019-08-02"
-      },
-      "updated": "2026-08-31T01:35:33.461276+00:00",
-      "links": {
-        "bibtex": "https://inspirehep.net/api/literature/1747886?format=bibtex",
-        "latex-eu": "https://inspirehep.net/api/literature/1747886?format=latex-eu",
-        "latex-us": "https://inspirehep.net/api/literature/1747886?format=latex-us",
-        "json": "https://inspirehep.net/api/literature/1747886?format=json",
-        "json-expanded": "https://inspirehep.net/api/literature/1747886?format=json-expanded",
-        "cv": "https://inspirehep.net/api/literature/1747886?format=cv",
-        "citations": "https://inspirehep.net/api/literature/?q=refersto%3Arecid%3A1747886"
-      },
-      "created": "2019-08-06T00:00:00+00:00"
+      }
     },
     {
-      "updated": "2026-08-31T01:40:02.469977+00:00",
-      "id": "1802096",
-      "links": {
-        "bibtex": "https://inspirehep.net/api/literature/1802096?format=bibtex",
-        "latex-eu": "https://inspirehep.net/api/literature/1802096?format=latex-eu",
-        "latex-us": "https://inspirehep.net/api/literature/1802096?format=latex-us",
-        "json": "https://inspirehep.net/api/literature/1802096?format=json",
-        "json-expanded": "https://inspirehep.net/api/literature/1802096?format=json-expanded",
-        "cv": "https://inspirehep.net/api/literature/1802096?format=cv",
-        "citations": "https://inspirehep.net/api/literature/?q=refersto%3Arecid%3A1802096"
-      },
       "metadata": {
         "publication_info": [
           {
@@ -3781,20 +3764,20 @@
         ],
         "earliest_date": "2020-06-19"
       },
+      "links": {
+        "bibtex": "https://inspirehep.net/api/literature/1802096?format=bibtex",
+        "latex-eu": "https://inspirehep.net/api/literature/1802096?format=latex-eu",
+        "latex-us": "https://inspirehep.net/api/literature/1802096?format=latex-us",
+        "json": "https://inspirehep.net/api/literature/1802096?format=json",
+        "json-expanded": "https://inspirehep.net/api/literature/1802096?format=json-expanded",
+        "cv": "https://inspirehep.net/api/literature/1802096?format=cv",
+        "citations": "https://inspirehep.net/api/literature/?q=refersto%3Arecid%3A1802096"
+      },
+      "id": "1802096",
+      "updated": "2026-08-31T01:40:02.469977+00:00",
       "created": "2020-06-22T00:00:00+00:00"
     },
     {
-      "updated": "2026-08-31T01:34:37.199030+00:00",
-      "id": "2104672",
-      "links": {
-        "bibtex": "https://inspirehep.net/api/literature/2104672?format=bibtex",
-        "latex-eu": "https://inspirehep.net/api/literature/2104672?format=latex-eu",
-        "latex-us": "https://inspirehep.net/api/literature/2104672?format=latex-us",
-        "json": "https://inspirehep.net/api/literature/2104672?format=json",
-        "json-expanded": "https://inspirehep.net/api/literature/2104672?format=json-expanded",
-        "cv": "https://inspirehep.net/api/literature/2104672?format=cv",
-        "citations": "https://inspirehep.net/api/literature/?q=refersto%3Arecid%3A2104672"
-      },
       "metadata": {
         "publication_info": [
           {
@@ -3888,11 +3871,21 @@
         ],
         "earliest_date": "2022-06-30"
       },
+      "links": {
+        "bibtex": "https://inspirehep.net/api/literature/2104672?format=bibtex",
+        "latex-eu": "https://inspirehep.net/api/literature/2104672?format=latex-eu",
+        "latex-us": "https://inspirehep.net/api/literature/2104672?format=latex-us",
+        "json": "https://inspirehep.net/api/literature/2104672?format=json",
+        "json-expanded": "https://inspirehep.net/api/literature/2104672?format=json-expanded",
+        "cv": "https://inspirehep.net/api/literature/2104672?format=cv",
+        "citations": "https://inspirehep.net/api/literature/?q=refersto%3Arecid%3A2104672"
+      },
+      "id": "2104672",
+      "updated": "2026-08-31T01:34:37.199030+00:00",
       "created": "2022-07-04T02:40:19.654088+00:00"
     },
     {
-      "created": "2001-06-26T00:00:00+00:00",
-      "id": "558985",
+      "updated": "2025-10-29T12:31:57.093638+00:00",
       "links": {
         "bibtex": "https://inspirehep.net/api/literature/558985?format=bibtex",
         "latex-eu": "https://inspirehep.net/api/literature/558985?format=latex-eu",
@@ -3902,7 +3895,6 @@
         "cv": "https://inspirehep.net/api/literature/558985?format=cv",
         "citations": "https://inspirehep.net/api/literature/?q=refersto%3Arecid%3A558985"
       },
-      "updated": "2025-10-29T12:31:57.093638+00:00",
       "metadata": {
         "first_author": {
           "affiliations_identifiers": [
@@ -3937,7 +3929,9 @@
           }
         ],
         "earliest_date": "2001-05"
-      }
+      },
+      "created": "2001-06-26T00:00:00+00:00",
+      "id": "558985"
     }
   ]
 }
